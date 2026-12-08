@@ -41,12 +41,10 @@ Hoje estou focado em evoluir minhas habilidades com **PHP e JavaScript**, domina
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
   <img width="12" />
-  <a href="https://github.com/joaotorresdev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white">
-      <img src="https://cdn.simpleicons.org/github/181717" height="40" alt="GitHub" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white">
+    <img src="https://cdn.simpleicons.org/github/181717" height="40" alt="GitHub" />
+  </picture>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" />
   <img width="12" />
@@ -58,8 +56,7 @@ Hoje estou focado em evoluir minhas habilidades com **PHP e JavaScript**, domina
 ### 📊 Meus commits
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joaotorresdev&show_icons=true&theme=github_dark&hide=stars,prs,issues,contribs&include_all_commits=true&hide_border=true&title_color=FFD700&icon_color=FFD700" alt="Total de commits" />
-  <img src="https://streak-stats.demolab.com/?user=joaotorresdev&theme=github-dark-blue&hide_border=true&stroke=FFD700&ring=FFD700&fire=FFD700&currStreakLabel=FFD700" alt="Sequência de commits" />
+  <img src="https://streak-stats.demolab.com/?user=joaotorresdev&theme=github-dark-blue&hide_border=true&stroke=FFD700&ring=FFD700&fire=FFD700&currStreakLabel=FFD700" alt="Commits e sequência" />
 </p>
 
 ---
@@ -69,5 +66,5 @@ Hoje estou focado em evoluir minhas habilidades com **PHP e JavaScript**, domina
 Se quiser conversar sobre programação, tecnologia ou novos projetos, fique à vontade para entrar em contato:
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/j.torresxxi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](COLE_AQUI_O_LINK_DO_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jvtorresdesigner@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaotorresdev/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jvtorresdesigner@gmail.com)
